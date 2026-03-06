@@ -1,0 +1,53 @@
+.app{
+    text-align: center;
+    background-color: aqua;
+    padding:0;
+    margin: 0;
+    border-radius: 5px;
+    border: 1px solid white;
+    
+}
+h1{
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    margin: 5px;
+}
+button{
+    padding: 20px;
+    margin: 5px;
+    justify-content: right;
+    color: black;
+    background-color: red;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 2px solid black;
+    
+
+}
+input{
+    padding: 20px;
+    margin: 5px;
+    border: 2px solid black;
+    font-size: 20px;
+    color: black;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+.video{
+     display: flex;
+     gap: 5px;
+     background-color: aqua;
+     
+}
+button:hover{
+    background-color: green;
+    color: yellow;
+}
+input:hover{
+    background-color:cadetblue;
+    color: blue;
+}
+div{
+    background-color: aqua;
+}
